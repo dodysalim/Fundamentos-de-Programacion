@@ -1,11 +1,24 @@
-<h1 align="center">Programming Fundamentals</h1>
-<p align="center"><b>Python · Practice repository</b></p>
-<p align="center"><a href="README.en.md">English</a></p>
+<h1 align="center">Fundamentos de Programación</h1>
+<p align="center"><b>Python · Funciones · Pruebas unitarias</b></p>
+<p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
 
 ---
 
-Repositorio inicial de fundamentos de programación. El archivo histórico `..py` está vacío; se conserva como parte del historial del proyecto.
+Ejercicio introductorio de Python que calcula la cantidad, mínimo, máximo y media de una lista de números. Es una práctica nueva de mantenimiento de este repositorio inicial; el archivo histórico `..py` permanece intacto.
 
-## Estado
+## Ejecutar
 
-Este repositorio es un punto de partida, no un curso terminado. Consulte el código de práctica y los materiales de [Python Prep](https://github.com/dodysalim/Python-Prep) para continuar aprendiendo.
+Python 3.10+; no requiere dependencias externas.
+
+```bash
+python fundamentos.py 5 12 18 20
+python -m unittest -v
+```
+
+## Qué se practica
+
+- Funciones, listas y diccionarios.
+- Validación de entradas y argumentos CLI.
+- Pruebas de casos normales, unitarios y vacíos.
+
+[Más material de práctica](https://github.com/dodysalim/Python-Prep).
